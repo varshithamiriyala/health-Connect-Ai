@@ -1,0 +1,6 @@
+{
+  "name": "HealthConnect AI",
+  "description": "An AI-powered premium healthcare mobile application featuring symptom checking, a nearby hospital finder, medical report scanner, medicine reminders, and health dashboards.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
